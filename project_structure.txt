@@ -27,3 +27,14 @@ retain-on-failure -> record trace for each test, but remove all traces from succ
 open trace using
 playwright show-trace trace.zip
 or can open in trace.playwright.dev
+
+CI/CD
+Jenkins
+Gitlab
+Argo CD
+
+What is APIRequestContext
+APIRequestContext is a class in playwright
+it gives you method like .get(), .post(),.put(), .delete() to send HTTP requests
+you do not create it directly- you get it using p.request.new_context()
+
